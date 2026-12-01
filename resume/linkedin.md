@@ -35,8 +35,3 @@ Other roles: copy the bullets from the marketing résumé (public/resume/Daniel-
 5. Salesforce
 
 Then add: Prompt Engineering, AI Governance, Model Context Protocol (MCP), Claude, Product Marketing, Competitive Analysis, Google Analytics 4 (GA4), Google Search Console, Meta Ads, LinkedIn Ads, Google Ads, Amazon Advertising, Email Marketing, Webinars, Dashboards & Reporting, A/B Testing, Cohort Analysis, Python, SQL, TypeScript, REST APIs, Make.com, n8n, Cross-functional Program Management.
-
-## Settings while job searching
-
-- Open to Work: **Recruiters only** (not the public green banner).
-- Settings → Visibility → "Share profile updates with your network": **Off** before editing, so your edits don't broadcast.
