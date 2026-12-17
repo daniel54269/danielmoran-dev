@@ -203,3 +203,83 @@ body > * { position: relative; z-index: 1; }
   transition: top 160ms var(--ease-out);
 }
 .skip-link:focus { top: 1rem; }
+
+/* ─────────────────────────────────────────────────────────────────────────
+   /work: rotating results ticker (components/ResultsTicker.tsx).
+   ───────────────────────────────────────────────────────────────────────── */
+.ticker { --h: 4.25rem; height: var(--h); overflow: hidden; }
+@media (min-width: 640px) { .ticker { --h: 5.5rem; } }
+.ticker-item { height: var(--h); display: flex; flex-direction: column; justify-content: center; }
+@keyframes ticker-roll {
+  0.00%, 14.00% { transform: translateY(calc(var(--h) * -0)); }
+  16.67%, 30.67% { transform: translateY(calc(var(--h) * -1)); }
+  33.33%, 47.33% { transform: translateY(calc(var(--h) * -2)); }
+  50.00%, 64.00% { transform: translateY(calc(var(--h) * -3)); }
+  66.67%, 80.67% { transform: translateY(calc(var(--h) * -4)); }
+  83.33%, 97.33% { transform: translateY(calc(var(--h) * -5)); }
+  100% { transform: translateY(calc(var(--h) * -6)); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ticker-track { animation: ticker-roll 16s var(--ease-in-out) infinite; }
+  .ticker:hover .ticker-track { animation-play-state: paused; }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   /work: case-card visual headers (components/CaseViz.tsx).
+   Base styles are the final state; each .a element animates FROM hidden once
+   InView sets data-inview="true". Reduced motion: no animation, final state.
+   ───────────────────────────────────────────────────────────────────────── */
+.case-viz {
+  background:
+    radial-gradient(60% 80% at 30% 0%, color-mix(in oklab, #e8e4dc 6%, transparent), transparent 70%),
+    radial-gradient(circle at 1px 1px, #27272a 1px, transparent 0) 0 0 / 16px 16px,
+    #0d0d0f;
+}
+.case-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0;
+  background: radial-gradient(70% 50% at 50% 0%, color-mix(in oklab, #e8e4dc 9%, transparent), transparent 70%);
+  transition: opacity 300ms var(--ease-out);
+}
+@media (hover: hover) {
+  .case-card:hover::after { opacity: 1; }
+}
+.viz-text { font-family: var(--font-geist-mono), ui-monospace, monospace; }
+.viz .a-grow, .viz .a-pop, .viz .viz-pulse { transform-box: fill-box; }
+.viz .a-grow { transform-origin: left center; }
+.viz .a-pop { transform-origin: center; }
+.viz .viz-flow, .viz .viz-sweep, .viz .viz-playhead { opacity: 0; }
+
+@keyframes viz-fade { from { opacity: 0; } }
+@keyframes viz-draw { from { stroke-dasharray: 1; stroke-dashoffset: 1; } to { stroke-dasharray: 1; stroke-dashoffset: 0; } }
+@keyframes viz-grow { from { transform: scaleX(0); } }
+@keyframes viz-pop { from { opacity: 0; transform: scale(0.7); } }
+@keyframes viz-light { from { fill: #27272a; fill-opacity: 1; } }
+@keyframes viz-flow { from { stroke-dashoffset: 28; } to { stroke-dashoffset: 0; } }
+@keyframes viz-sweep { 0% { transform: translateX(0); opacity: 0; } 8%, 85% { opacity: 0.7; } 100% { transform: translateX(306px); opacity: 0; } }
+@keyframes viz-playhead { 0% { transform: translateX(0); opacity: 0.9; } 92% { opacity: 0.9; } 100% { transform: translateX(340px); opacity: 0; } }
+@keyframes viz-pulse {
+  0%, 12% { border-color: #3f3f46; color: #e4e4e7; }
+  6% { border-color: #e8e4dc; color: #fafafa; box-shadow: 0 0 14px -2px color-mix(in oklab, #e8e4dc 45%, transparent); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .viz .a { animation-play-state: paused; }
+  .viz[data-inview="true"] .a { animation-play-state: running; }
+
+  .viz .a-fade  { animation: viz-fade 0.6s var(--ease-out) var(--d, 0s) both; }
+  .viz .a-draw  { animation: viz-draw 0.9s var(--ease-in-out) var(--d, 0s) both; }
+  .viz .a-grow  { animation: viz-grow 0.9s var(--ease-out) var(--d, 0s) both; }
+  .viz .a-pop   { animation: viz-pop 0.5s var(--ease-out) var(--d, 0s) both; }
+  .viz .a-light { animation: viz-light 0.35s var(--ease-out) var(--d, 0s) both; }
+  .viz .viz-flow { opacity: 1; stroke-dasharray: 4 10; animation: viz-fade 0.4s linear 1.2s both, viz-flow 1.4s linear 1.2s infinite; }
+  .viz .viz-sweep { animation: viz-sweep 3.2s var(--ease-in-out) 1.8s infinite; }
+  .viz .viz-playhead { animation: viz-playhead 3s linear 1s infinite; }
+  .viz .viz-pulse {
+    animation: viz-pop 0.5s var(--ease-out) var(--d, 0s) both, viz-pulse 3.6s linear calc(1.2s + var(--p, 0s)) infinite;
+  }
+}
