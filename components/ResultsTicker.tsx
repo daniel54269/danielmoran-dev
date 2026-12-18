@@ -4,7 +4,7 @@
  */
 const RESULTS = [
   { result: "ACOS 81% → 38%", where: "Nokkomo Mints · 90 days" },
-  { result: "85+ tasks automated", where: "Wealth Enhancement Group" },
+  { result: "~60 hrs / week saved", where: "WEG · 27 automations, 85+ tasks" },
   { result: "3 tracking systems → 1", where: "Novadontics · 3 brands" },
   { result: "30+ posts / mo per brand", where: "Cowork content pipeline" },
   { result: "13 MCP tools, open source", where: "hubspot-mcp" },

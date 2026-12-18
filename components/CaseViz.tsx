@@ -80,10 +80,10 @@ function TaskGrid() {
       })}
       <rect className="a viz-sweep" x="44" y="48" width="3" height="92" rx="1.5" fill={CREAM} />
       <text className="a a-fade viz-text" style={d(1.6)} x="47" y="170" fill="#d4d4d8" fontSize="13.5">
-        85+ tasks off the team&apos;s plate
+        27 automations · 85+ recurring tasks
       </text>
       <text className="a a-fade viz-text" style={d(1.75)} x="47" y="188" fill={MUTED} fontSize="11.5">
-        90+ scheduled jobs · 600+ tests
+        ~60 hrs / week saved · 90+ scheduled jobs
       </text>
     </svg>
   );
@@ -221,7 +221,7 @@ function Shot({ priority }: { priority?: boolean }) {
 
 const VIZ: Record<string, { caption?: string; render: (featured: boolean) => ReactNode }> = {
   "novadontics-multi-brand": { caption: "3 tracking systems → 1", render: () => <Merge /> },
-  "weg-paid-media": { caption: "Recurring tasks automated", render: () => <TaskGrid /> },
+  "weg-paid-media": { caption: "85+ recurring tasks, 27 automations", render: () => <TaskGrid /> },
   "nokkomo-amazon-ads": { caption: "Spend up, cost down", render: () => <Bars /> },
   "cowork-automation-pipeline": { caption: "30+ posts / month, per brand", render: () => <Pipeline /> },
   "haze-tiktok-framework": { caption: "The first six seconds", render: () => <Timeline /> },
