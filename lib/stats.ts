@@ -18,12 +18,12 @@ export type Kpi = {
 
 export const kpis: Kpi[] = [
   {
-    id: "weg-tasks-automated",
-    label: "Recurring tasks automated",
-    value: 85,
-    suffix: "+",
+    id: "weg-hours-saved",
+    label: "Hours / week saved",
+    value: 60,
+    prefix: "~",
     trend: "up",
-    context: "WEG · 90+ scheduled jobs",
+    context: "WEG · 27 automations covering 85+ recurring tasks",
   },
   {
     id: "nokkomo-interns",
@@ -67,7 +67,7 @@ export const activity: ActivityEntry[] = [
   },
   {
     when: "2026",
-    title: "WEG: AI marketing-automation platform live, 85+ recurring tasks automated with compliance-gated GenAI content",
+    title: "WEG: AI marketing-automation platform live, 27 automations covering 85+ recurring tasks, ~60 hrs/week saved, with compliance-gated GenAI content",
     meta: "90+ jobs · 600+ tests",
   },
   {

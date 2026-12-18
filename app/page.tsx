@@ -142,7 +142,7 @@ export default async function HomePage() {
                 {[
                   {
                     k: "AI marketing automation",
-                    v: "90+ scheduled jobs, 85+ recurring tasks off the team",
+                    v: "27 automations covering 85+ recurring tasks, ~60 hrs/week saved",
                     w: "Wealth Enhancement Group",
                   },
                   {
