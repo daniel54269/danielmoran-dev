@@ -1,0 +1,55 @@
+---
+title: "Clay enrichment table for local lead gen"
+client: "HAZE Media Agency"
+domain: "Marketing Ops / Lead Enrichment"
+role: "Builder"
+year: "2026"
+headline: "A Clay table that turns a list of 25 local home-service businesses into named owners, verified emails, review data, and a fit score."
+description: "Built on Clay's free plan in about 35 minutes. Google review data, AI web research for the owner, a work email waterfall, ZeroBounce verification, an AI opening line, and a formula that ranks who to call first."
+metric:
+  - { label: "Leads enriched", value: "25" }
+  - { label: "Owners named", value: "10" }
+  - { label: "Emails verified", value: "7" }
+  - { label: "Credits used", value: "78.5 / 200" }
+stack: ["Clay", "Google reviews lookup", "Claygent web research", "Work email waterfall", "ZeroBounce", "Clay formulas"]
+order: 7
+featured: false
+---
+
+## The problem
+
+A small agency lives on local outreach. The slow part is not writing the email. It is finding out who owns a roofing company in Escondido, whether their email is real, and whether they are even worth contacting. By hand that is about 10 minutes a lead: open the site, check the state license board, guess an address, check reviews. For 25 leads that is more than 4 hours (my estimate).
+
+## What I built
+
+One Clay table, 25 rows, all North County San Diego home-service businesses (roofing, HVAC, plumbing, pools, tree care, fencing, garage doors) pulled from lead lists I had already built and never contacted.
+
+| Step | Clay tool | Cost per row | Result |
+|---|---|---|---|
+| Reviews | Google "Find business reviews information" | 0.2 | 24 of 25 with rating and review count |
+| Owner | Use AI, web research (Claygent) | ~1.9 | 10 of 25 named owners with a source link |
+| Email | Work Email waterfall | ~1.1 | 8 emails found |
+| Check | ZeroBounce verify | 0.1 | 7 valid, 1 rejected |
+| Opener | Use AI, content | 0.7 | 25 one-line openers from the review data |
+| Fit score | Formula | free | 0 to 100 ranking |
+
+The fit score adds 40 for a verified email, 20 for a named owner, 20 for fewer than 50 reviews (room to grow), 10 for a 4.5+ rating, and 10 for high-ticket trades (roofing, HVAC, plumbing). The top of the list is a 100-point HVAC shop with a verified owner email.
+
+## What I learned
+
+**Match on more than the domain.** My first reviews lookup used only the website domain. About 9 of 25 came back as the wrong business (an animal hospital, a roofer in another state). Adding the business name and "town, CA" fixed every one of them for 0.2 credits a row. Cheap to fix, expensive to miss.
+
+**A strict prompt beats a high hit rate.** I told the owner-research step to return nothing rather than guess. It named 10 of 25. Where I could check against state license records, 5 of 6 names matched exactly and 1 had a different last name. My own license-board data had owners for 4 businesses Clay missed, so the best setup uses both.
+
+**Verify before anything goes out.** One of the 8 found emails failed ZeroBounce. Without that column it would have been a bounce on a brand-new sending domain.
+
+## Numbers
+
+- 25 leads enriched, 0 emails sent from Clay
+- 24 review lookups matched, 10 owners named, 8 emails found, 7 verified valid
+- 78.5 of 200 free credits used
+- About 35 minutes start to finish, including learning the tool, against an estimated 4+ hours by hand
+
+## What happens next
+
+The 7 verified owner emails went into my outreach system as leads, behind the same review and approval gates as every other lead. Clay finds and checks; the message is still written and reviewed by a person.
