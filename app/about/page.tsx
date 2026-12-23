@@ -41,7 +41,7 @@ export default function AboutPage() {
         <h2>Roles</h2>
         <p>
           At <strong>Wealth Enhancement Group</strong> I designed and run an AI marketing-automation platform
-          of 90+ scheduled jobs that took 85+ recurring tasks off the marketing team, built generative-AI content
+          of 27 automations that replace about 60 hours a week of manual work, built generative-AI content
           pipelines where every prospect-facing asset passes a compliance screen and human sign-off, and
           architected the multi-channel attribution model leadership uses for budget decisions. Before that I was <strong>Director of Marketing at Novadontics</strong>{" "}
           (May 2025 &ndash; August 2025), where I owned marketing across three brands, reported into the CEO,

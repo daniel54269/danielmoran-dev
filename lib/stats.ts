@@ -23,7 +23,7 @@ export const kpis: Kpi[] = [
     value: 60,
     prefix: "~",
     trend: "up",
-    context: "WEG · 27 automations covering 85+ recurring tasks",
+    context: "WEG · 27 automations running 72 scheduled tasks",
   },
   {
     id: "nokkomo-interns",
@@ -72,8 +72,8 @@ export const activity: ActivityEntry[] = [
   },
   {
     when: "2026",
-    title: "WEG: AI marketing-automation platform live, 27 automations covering 85+ recurring tasks, ~60 hrs/week saved, with compliance-gated GenAI content",
-    meta: "90+ jobs · 600+ tests",
+    title: "WEG: AI marketing-automation platform live, 27 automations running 72 scheduled tasks, ~60 hrs/week saved, with compliance-gated GenAI content",
+    meta: "72 scheduled tasks · 600+ tests",
   },
   {
     when: "May 2026",

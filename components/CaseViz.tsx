@@ -67,23 +67,23 @@ function Merge() {
   );
 }
 
-/* WEG: 85 recurring tasks, lit one by one, with a sweep for the scheduled runs. */
+/* WEG: 72 scheduled tasks, lit one by one, with a sweep for the scheduled runs. */
 function TaskGrid() {
-  const cols = 17;
-  const cells = Array.from({ length: 85 }, (_, i) => i);
+  const cols = 18;
+  const cells = Array.from({ length: 72 }, (_, i) => i);
   return (
     <svg viewBox="0 0 400 220" className="h-full w-full" aria-hidden="true">
       {cells.map((i) => {
-        const x = 47 + (i % cols) * 18;
-        const y = 52 + Math.floor(i / cols) * 18;
-        return <rect key={i} className="a a-light" style={d(0.2 + i * 0.016)} x={x} y={y} width="13" height="13" rx="3" fill={CREAM} fillOpacity="0.85" />;
+        const x = 47 + (i % cols) * 17;
+        const y = 62 + Math.floor(i / cols) * 17;
+        return <rect key={i} className="a a-light" style={d(0.2 + i * 0.016)} x={x} y={y} width="12" height="12" rx="3" fill={CREAM} fillOpacity="0.85" />;
       })}
-      <rect className="a viz-sweep" x="44" y="48" width="3" height="92" rx="1.5" fill={CREAM} />
-      <text className="a a-fade viz-text" style={d(1.6)} x="47" y="170" fill="#d4d4d8" fontSize="13.5">
-        27 automations · 85+ recurring tasks
+      <rect className="a viz-sweep" x="44" y="58" width="3" height="71" rx="1.5" fill={CREAM} />
+      <text className="a a-fade viz-text" style={d(1.6)} x="47" y="160" fill="#d4d4d8" fontSize="13.5">
+        27 automations · 72 scheduled tasks
       </text>
-      <text className="a a-fade viz-text" style={d(1.75)} x="47" y="188" fill={MUTED} fontSize="11.5">
-        ~60 hrs / week saved · 90+ scheduled jobs
+      <text className="a a-fade viz-text" style={d(1.75)} x="47" y="178" fill={MUTED} fontSize="11.5">
+        ~60 hrs / week saved
       </text>
     </svg>
   );
@@ -221,7 +221,7 @@ function Shot({ priority }: { priority?: boolean }) {
 
 const VIZ: Record<string, { caption?: string; render: (featured: boolean) => ReactNode }> = {
   "novadontics-multi-brand": { caption: "3 tracking systems → 1", render: () => <Merge /> },
-  "weg-paid-media": { caption: "85+ recurring tasks, 27 automations", render: () => <TaskGrid /> },
+  "weg-paid-media": { caption: "27 automations, ~60 hrs a week saved", render: () => <TaskGrid /> },
   "nokkomo-amazon-ads": { caption: "More buyers, more repeat orders", render: () => <Bars /> },
   "cowork-automation-pipeline": { caption: "30+ posts / month, per brand", render: () => <Pipeline /> },
   "haze-tiktok-framework": { caption: "The first six seconds", render: () => <Timeline /> },
