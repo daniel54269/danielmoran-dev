@@ -58,7 +58,7 @@ const roles = [
     org: "Nokkomo Mints",
     when: "Sep 2023 – Present · North County San Diego",
     bullets: [
-      { v: "me", t: "Cut Amazon Advertising ACOS from <b>81% to 38% in 90 days</b> (2024) while scaling daily spend 3×; brand now sells across Shopify, Amazon FBA, Walmart, and TikTok Shop." },
+      { v: "me", t: "Raised Amazon conversion from <b>5.7% to 8.9%</b> in 2026 and grew Subscribe &amp; Save from 1 to 70 subscribers; brand sells across Shopify, Amazon FBA, Walmart, and TikTok Shop." },
       { v: "m", t: "Built an intern program of <b>30 active interns across 8 universities</b>; co-led positioning, pack design, and go-to-market." },
       { v: "e", t: "Built an intern program now <b>30 active across 8 universities</b>; built weekly negative-keyword harvesting and creative-rotation systems for Amazon Ads." },
     ],
@@ -113,7 +113,7 @@ const variants = {
     // 10/16 Daniel tapped "Yes, both changes" (a resume coach: open with branding and highlights). Facts already on the resume only.
     highlights: [
       "Automated <b>100+ recurring tasks for a full marketing team</b> at Wealth Enhancement Group, built in about three months.",
-      "Cut Amazon Ads ACOS from <b>81% to 38% in 90 days</b> while scaling daily spend 3×.",
+      "Raised Amazon conversion from <b>5.7% to 8.9%</b> in 2026 at a brand I co-founded.",
       "Moved <b>1,800+ leads a week</b> into the CRM with <b>4,888 automated tests</b> guarding every production write.",
     ],
   },

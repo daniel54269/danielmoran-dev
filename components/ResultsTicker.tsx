@@ -3,7 +3,7 @@
  * reduced motion shows the first result, still. Every line is stated on that case study's page.
  */
 const RESULTS = [
-  { result: "ACOS 81% → 38%", where: "Nokkomo Mints · 90 days" },
+  { result: "5.7% → 8.9% conversion", where: "Nokkomo Mints · Amazon, 2026" },
   { result: "~60 hrs / week saved", where: "WEG · 27 automations, 85+ tasks" },
   { result: "3 tracking systems → 1", where: "Novadontics · 3 brands" },
   { result: "30+ posts / mo per brand", where: "Cowork content pipeline" },

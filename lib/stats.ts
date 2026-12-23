@@ -61,6 +61,11 @@ export type ActivityEntry = {
 
 export const activity: ActivityEntry[] = [
   {
+    when: "2026",
+    title: "Nokkomo Mints: Amazon conversion 5.7% to 8.9%, Subscribe & Save from 1 subscriber to 70",
+    meta: "CMO / Co-founder",
+  },
+  {
     when: "Sep 2026",
     title: "Nokkomo Mints: four channels live (Shopify, Amazon FBA, Walmart, TikTok Shop); B2B wholesale is the growth motion",
     meta: "CMO / Co-founder",
@@ -94,11 +99,6 @@ export const activity: ActivityEntry[] = [
   {
     when: "2024",
     title: "Nokkomo Mints: built and managed an 8-person UCLA intern team across creative, content, and Amazon ops",
-    meta: "CMO / Co-founder",
-  },
-  {
-    when: "2024",
-    title: "Nokkomo Mints: Amazon ACOS 81% to 38% in 90 days, 3× spend scale",
     meta: "CMO / Co-founder",
   },
 ];

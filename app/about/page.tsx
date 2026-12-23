@@ -47,8 +47,8 @@ export default function AboutPage() {
           (May 2025 &ndash; August 2025), where I owned marketing across three brands, reported into the CEO,
           and rebuilt the HubSpot lifecycle and Google Tag Manager attribution in ninety days. I am also
           co-founder and CMO of <strong>Nokkomo Mints</strong>, where I built the marketing function from
-          inception, built an intern program now 24 strong across eight universities, covering creative, content, and Amazon operations, and
-          reduced Amazon Advertising ACOS from 81% to 38% in 2024 while scaling daily ad spend 3×. The brand now sells across four channels (Shopify, Amazon FBA, Walmart, TikTok Shop), and B2B wholesale is the current growth motion.
+          inception, and built an intern program now 24 strong across eight universities, covering creative, content, and Amazon operations.
+          In 2026 our Amazon listing conversion went from 5.7% to 8.9%, and Subscribe &amp; Save grew from 1 subscriber to 70. The brand now sells across four channels (Shopify, Amazon FBA, Walmart, TikTok Shop), and B2B wholesale is the current growth motion.
         </p>
         <p>
           Separately I run <strong>HAZE</strong>, a registered trademark covering creative brand work in art,

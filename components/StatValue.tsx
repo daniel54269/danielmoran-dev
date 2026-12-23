@@ -3,7 +3,7 @@ import { CountUp } from "@/components/CountUp";
 /**
  * A case-study stat that counts up when scrolled into view.
  * Only values shaped like "<prefix><number><text>" animate ("85+", "~20 hrs / brand / mo").
- * Values with two numbers ("81% → 38%", "3 → 1") or none ("Same day") stay static,
+ * Values with two numbers ("5.7% → 8.9%", "3 → 1") or none ("Same day") stay static,
  * because counting either side from zero would misstate them.
  * Screen readers get the exact text; the animated copy is aria-hidden.
  */

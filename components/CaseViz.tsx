@@ -89,13 +89,13 @@ function TaskGrid() {
   );
 }
 
-/* Nokkomo: ACOS down, daily spend up, same 90 days. */
+/* Nokkomo on Amazon, 2026: conversion (Jan-Mar vs Apr-Sep) and Subscribe & Save subscribers (Jan vs Dec). */
 function Bars() {
   const track = 230;
   const x0 = 120;
   const rows = [
-    { label: "ACOS", before: 0.81, after: 0.38, b: "81%", a: "38%", y: 58 },
-    { label: "Daily spend", before: 1 / 3, after: 1, b: "1×", a: "3×", y: 134 },
+    { label: "Conversion", before: 0.57, after: 0.89, b: "5.7% Jan–Mar", a: "8.9%", y: 58 },
+    { label: "Subscribers", before: 1 / 70, after: 1, b: "1 in January", a: "70", y: 134 },
   ];
   return (
     <svg viewBox="0 0 400 220" className="h-full w-full" aria-hidden="true">
@@ -106,7 +106,7 @@ function Bars() {
           </text>
           <rect className="a a-grow" style={d(0.2 + i * 0.5)} x={x0} y={r.y} width={track * r.before} height="16" rx="4" fill={LINE} />
           <text className="a a-fade viz-text" style={d(0.7 + i * 0.5)} x={x0 + track * r.before + 6} y={r.y + 12} fill={MUTED} fontSize="11.5">
-            {r.b} before
+            {r.b}
           </text>
           <rect className="a a-grow" style={d(0.45 + i * 0.5)} x={x0} y={r.y + 22} width={track * r.after} height="16" rx="4" fill={CREAM} />
           <text className="a a-fade viz-text" style={d(0.95 + i * 0.5)} x={x0 + track * r.after + 6} y={r.y + 34} fill={CREAM} fontSize="12.5" fontWeight="600">
@@ -115,7 +115,7 @@ function Bars() {
         </g>
       ))}
       <text className="viz-text" x="20" y="204" fill={MUTED} fontSize="11.5">
-        2024 turnaround · 90 days
+        Amazon · 2026
       </text>
     </svg>
   );
@@ -222,7 +222,7 @@ function Shot({ priority }: { priority?: boolean }) {
 const VIZ: Record<string, { caption?: string; render: (featured: boolean) => ReactNode }> = {
   "novadontics-multi-brand": { caption: "3 tracking systems → 1", render: () => <Merge /> },
   "weg-paid-media": { caption: "85+ recurring tasks, 27 automations", render: () => <TaskGrid /> },
-  "nokkomo-amazon-ads": { caption: "Spend up, cost down", render: () => <Bars /> },
+  "nokkomo-amazon-ads": { caption: "More buyers, more repeat orders", render: () => <Bars /> },
   "cowork-automation-pipeline": { caption: "30+ posts / month, per brand", render: () => <Pipeline /> },
   "haze-tiktok-framework": { caption: "The first six seconds", render: () => <Timeline /> },
   "hubspot-mcp": { caption: "13 tools · writes off by default", render: () => <Tools /> },

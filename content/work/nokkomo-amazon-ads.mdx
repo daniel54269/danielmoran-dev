@@ -1,61 +1,50 @@
 ---
-title: "Nokkomo Mints: Amazon Ads Turnaround"
+title: "Nokkomo Mints: Amazon Growth in 2026"
 client: "Nokkomo Mints"
 domain: "DTC / Amazon"
 role: "CMO & Co-founder"
 year: "Sep 2023 – Present"
-headline: "Cut Amazon ACOS from 81% → 38% in 2024 while scaling daily spend 3×. Four channels live today."
-description: "A DTC mints brand bleeding on Amazon Ads. Rebuilt the architecture in 90 days, then took the brand to four sales channels."
+headline: "Amazon conversion up from 5.7% to 8.9% in 2026, and Subscribe & Save from 1 subscriber to 70."
+description: "How a small family brand grew on Amazon in its first full year there, with a daily view of what ads really cost."
 metric:
-  - { label: "ACOS (2024)", value: "81% → 38%" }
+  - { label: "Conversion (2026)", value: "5.7% → 8.9%" }
+  - { label: "Subscribe & Save", value: "1 → 70" }
+  - { label: "Units vs. 2025", value: "~16×" }
   - { label: "Channels live", value: "4" }
-  - { label: "Interns managed", value: "24 active" }
-  - { label: "Daily spend", value: "3× scale" }
-stack: ["Amazon Ads", "Triple Whale", "Klaviyo", "Shopify", "Meta Ads", "GA4"]
+stack: ["Amazon Ads", "Seller Central", "Shopify", "Claude", "Node.js"]
 order: 3
 featured: true
 ---
 
 ## The context
 
-Nokkomo Mints is a DTC mints brand selling on Amazon and Shopify. When I joined as co-founder and CMO, the Amazon advertising operation was running at **81% ACOS**: meaningfully negative unit economics. The account had a single Sponsored Products campaign attempting to do the work of a full structure: broad-match keywords with no negatives, no Sponsored Brands or Sponsored Display coverage, and creative that had not been refreshed in months.
+Nokkomo Mints is a mints brand I co-founded. Our Amazon sales began in July 2025, so 2026 was our first full year there.
 
-The brand had reached the point where two options remained: continue spending against the current account structure, or rebuild from a clean baseline. We chose the latter.
+Early in the year we had the traffic but not the sales. From January to March, 5.7% of visits turned into a sale. February was the lowest month, at 5%.
 
-## What I built
+## How we run it
 
-**A new Amazon Ads architecture from scratch.**
+This is a family team. I own marketing and the automation. A family member manages the ad campaigns day to day.
 
-- **Campaign structure.** Tight Sponsored Products with separate exact / phrase / broad campaigns per product. Sponsored Brands for branded defense + category headlines. Sponsored Display for retargeting cart-abandoners and competitor ASINs.
-- **Negative-keyword harvesting cadence.** Weekly review of search-term reports. Bad search terms get added to a master negative list within 7 days, capped at a fixed waste threshold.
-- **Creative rotation system.** Three image+headline variants per product running in parallel, swapped on a 14-day cadence based on CTR + CVR. Killed underperformers fast.
-- **Bid + budget logic.** Day-parted bids reflecting actual conversion curves, not Amazon's default. Budget caps that flexed by day of week based on the prior 28-day attribution window.
+- **Separate campaigns by job.** One finds new search terms, one targets competitor products, and one bids on the keywords we already know.
+- **Negative keywords.** Search terms that spend without selling get reviewed and blocked. The list is now past 350.
+- **A daily ad report.** An automation I built with Claude pulls the numbers from Amazon each day. It ranks the search terms that lose money and suggests cuts. A person decides what changes.
+- **Ad cost against all sales.** Ad reports only count the orders an ad gets credit for. We also compare ad spend with every Amazon sale, so we don't cut ads that help more than they show.
 
-**A DTC funnel alongside Amazon** so the brand wasn't single-channel-dependent:
+## What changed in 2026
 
-- Shopify storefront with simplified PDP
-- Klaviyo lifecycle: welcome, abandon-cart, post-purchase reorder
-- Meta retargeting with Triple Whale attribution
-- Cross-channel reporting so we could see actual CAC, not Amazon-only ROAS
+- **Conversion:** 5.7% from January to March, 8.9% from April to September
+- **Subscribe & Save:** 1 subscriber in January, 70 in December, up every month
+- **Units sold:** about 16 times the same period in 2025, when we had only just started selling
+
+## What still needs work
+
+Ads cost more per sale than I want, and that got harder in the holiday season. The next job is to win more sales from search without paying for the click.
 
 ## Team
 
-I built the intern program from scratch; it now runs **24 active interns across eight universities** (UCLA, USC, Cal Poly SLO, SDSU, Michigan State, LMU, CSUN, and Illinois) across three workstreams (creative production, content operations, and Amazon catalog management), with rotating role assignments by quarter and weekly review cadences. The intern program also served as a structured pipeline for full-time hiring conversations and provided meaningful early-career experience to the team.
+I built the intern program from scratch. It now runs **24 active interns across eight universities** (UCLA, USC, Cal Poly SLO, SDSU, Michigan State, LMU, CSUN, and Illinois), covering creative, content, and Amazon catalog work.
 
-## Outcome
+## Sources
 
-- **ACOS 81% → 38%** in 90 days
-- **Daily spend scaled 3×** while ACOS came down
-- Brand became profitable on Amazon for the first time
-- Built an intern program that started at eight and now runs 24 active across eight universities
-
-## Where it stands in 2026
-
-The numbers above are that year's turnaround, not a running rate. Two years on, the brand sells
-across four channels (Shopify, Amazon FBA, Walmart, and TikTok Shop), carries two USPTO-registered
-trademarks, and leads with wholesale rather than paid acquisition. I report the 2024 figures because
-that was the turnaround I ran; the current picture sits beside them so the two are never confused.
-
-## Why this engagement matters
-
-This was not an agency engagement. As co-founder I held equity in the outcome and full responsibility for the end-to-end marketing function: ad architecture, creative, Shopify storefront, and lifecycle email. The results reflect what is possible when an engineer rebuilds an advertising account from first principles, rather than operating within the defaults that a dashboard surfaces.
+Numbers come from Amazon Seller Central: business reports for conversion, and the Subscribe & Save and year-to-date screens as of December 22, 2026.
