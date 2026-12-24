@@ -38,22 +38,22 @@ export default async function WorkPage({ params }: { params: Promise<{ slug: str
           <Link href="/work" className="text-sm text-ink-400 hover:text-accent-soft">
             ← All work
           </Link>
-          <div className="mt-6 flex flex-wrap items-center gap-3 text-xs uppercase tracking-widest text-ink-400">
+          <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs uppercase tracking-widest text-ink-400">
             <span>{entry.client}</span>
-            <span className="h-1 w-1 rounded-full bg-ink-700" />
+            <span className="hidden h-1 w-1 rounded-full bg-ink-700 sm:block" />
             <span>{entry.domain}</span>
-            <span className="h-1 w-1 rounded-full bg-ink-700" />
+            <span className="hidden h-1 w-1 rounded-full bg-ink-700 sm:block" />
             <span>{entry.role}</span>
-            <span className="h-1 w-1 rounded-full bg-ink-700" />
+            <span className="hidden h-1 w-1 rounded-full bg-ink-700 sm:block" />
             <span>{entry.year}</span>
           </div>
           <h1 className="mt-4 font-serif font-normal text-4xl sm:text-5xl tracking-tight text-ink-50 max-w-3xl leading-[1.05]">
             {entry.headline}
           </h1>
-          <div className="mt-8 grid gap-5 sm:grid-cols-2 md:grid-cols-4">
+          <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-4">
             {entry.metric.map((m) => (
               <div key={m.label} className="rounded-xl border border-ink-800 p-4">
-                <div className="text-2xl font-semibold text-ink-50 tabular-nums">{m.value}</div>
+                <div className="text-xl font-semibold leading-tight text-ink-50 tabular-nums sm:text-2xl">{m.value}</div>
                 <div className="mt-1 text-[11px] uppercase tracking-wider text-ink-400">{m.label}</div>
               </div>
             ))}

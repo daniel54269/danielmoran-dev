@@ -200,6 +200,34 @@ function Pipeline() {
   );
 }
 
+/* Clay table: 25 local businesses in, an owner's name for 10, a verified email for 7. One mark each. */
+function Enriched() {
+  const rows = [
+    { label: "Businesses", n: 25, y: 66 },
+    { label: "Owner named", n: 10, y: 110 },
+    { label: "Email verified", n: 7, y: 154 },
+  ];
+  const x0 = 134;
+  const step = 9.4;
+  return (
+    <svg viewBox="0 0 400 220" className="h-full w-full" aria-hidden="true">
+      {rows.map((r, i) => (
+        <g key={r.label}>
+          <text className="viz-text" x="20" y={r.y + 13} fill="#d4d4d8" fontSize="12.5">
+            {r.label}
+          </text>
+          {Array.from({ length: r.n }, (_, k) => (
+            <rect key={k} className="a a-light" style={d(0.2 + i * 0.45 + k * 0.02)} x={x0 + k * step} y={r.y} width="6.4" height="18" rx="2" fill={CREAM} fillOpacity="0.85" />
+          ))}
+          <text className="a a-fade viz-text" style={d(0.4 + i * 0.45)} x={x0 + r.n * step + 6} y={r.y + 14} fill={CREAM} fontSize="13.5" fontWeight="600">
+            {r.n}
+          </text>
+        </g>
+      ))}
+    </svg>
+  );
+}
+
 /* Aqua: a real screenshot of the page that shipped at aqua.mx. */
 function Shot({ priority }: { priority?: boolean }) {
   return (
@@ -226,6 +254,7 @@ const VIZ: Record<string, { caption?: string; render: (featured: boolean) => Rea
   "cowork-automation-pipeline": { caption: "30+ posts / month, per brand", render: () => <Pipeline /> },
   "haze-tiktok-framework": { caption: "The first six seconds", render: () => <Timeline /> },
   "hubspot-mcp": { caption: "13 tools · writes off by default", render: () => <Tools /> },
+  "clay-lead-enrichment": { caption: "From a list to people you can email", render: () => <Enriched /> },
   "aqua-zihuatanejo": { render: (f) => <Shot priority={f} /> },
 };
 

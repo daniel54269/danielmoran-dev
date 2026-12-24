@@ -40,7 +40,7 @@ export default async function HomePage() {
               </h1>
               <p className="mt-6 max-w-3xl text-base sm:text-lg lg:text-xl text-ink-300 leading-relaxed">
                 I build the AI systems behind modern marketing: generative-AI content with built-in compliance review, multi-channel attribution, and automation that takes recurring work off the team.{" "}
-                <span className="text-ink-100">Computer Science background and five years of software engineering at Cubic Transportation, applied across marketing leadership at Wealth Enhancement Group, Novadontics, and Nokkomo Mints.</span>
+                <span className="text-ink-100">Computer Science background and five years of software engineering at Cubic Transportation, applied to marketing at Wealth Enhancement Group and Novadontics.</span>
               </p>
               <div className="mt-8 flex flex-wrap gap-2.5">
                 <Link
@@ -70,7 +70,7 @@ export default async function HomePage() {
           </div>
           <h2 className={sectionHeadline}>Three lanes of creative output.</h2>
           <p className="mt-3 max-w-prose text-ink-300">
-            One sample from each lane: AI-generated, self-produced, and work I&rsquo;ve directed with the Nokkomo intern team.
+            One sample from each lane: AI-generated, self-produced, and work I&rsquo;ve directed with a student intern team.
           </p>
         </Reveal>
 
@@ -157,7 +157,7 @@ export default async function HomePage() {
                   },
                   {
                     k: "hubspot-mcp",
-                    v: "13 tools, TypeScript, MIT — Claude reads and writes CRM",
+                    v: "13 tools, TypeScript, MIT. Claude reads and writes the CRM",
                     w: "Open source",
                   },
                 ].map((row) => (
@@ -267,13 +267,13 @@ export default async function HomePage() {
             />
             <div className="space-y-4 text-ink-300 leading-relaxed">
               <p>
-                I&rsquo;m Daniel, an AI marketing leader and marketing engineer based in North County San Diego. CS from the University of San Diego (2018–2022), then five years of systems engineering at <strong className="text-ink-50">Cubic Transportation</strong> in Java, Python, and C++. I now apply that engineering background to marketing operations: building AI-augmented systems for attribution, content production, and CRM automation.
+                I&rsquo;m Daniel, an AI marketing leader and marketing engineer based in North County San Diego. CS from the University of San Diego, plus five years of systems engineering at <strong className="text-ink-50">Cubic Transportation</strong> in Java, Python, and C++. I now apply that engineering background to marketing operations: building AI-augmented systems for attribution, content production, and CRM automation.
               </p>
               <p>
-                Today I run AI marketing automation, GenAI content, and attribution at <strong className="text-ink-50">Wealth Enhancement Group</strong>, previously served as <strong className="text-ink-50">Director of Marketing at Novadontics</strong> (May 2025 – Aug 2025; 3 brands, reporting to CEO), and serve as <strong className="text-ink-50">co-founder/CMO at Nokkomo Mints</strong> (four-channel DTC; Amazon conversion 5.7%&rarr;8.9% in 2026, 24 interns across 8 universities, B2B wholesale today).
+                Today I run AI marketing automation, GenAI content, and attribution at <strong className="text-ink-50">Wealth Enhancement Group</strong>, after serving as <strong className="text-ink-50">Director of Marketing at Novadontics</strong> (May 2025 – Aug 2025; 3 brands, reporting to CEO).
               </p>
               <p>
-                On the side I run <strong className="text-ink-50">HAZE</strong> (registered TM), creative brand work that keeps me sharp on the consumer side.
+                Before that I founded and ran <strong className="text-ink-50">HAZE Media Agency</strong> (May 2024 – Apr 2025): an AI content pipeline with 30+ posts a month per brand, and TikTok campaigns that passed a million views.
               </p>
               <p>
                 <Link href="/about" className="text-accent-soft hover:text-accent">More about how I work →</Link>
@@ -292,7 +292,7 @@ export default async function HomePage() {
           </div>
           <h2 className={`${sectionHeadline} italic`}>Let&rsquo;s talk.</h2>
           <p className="mt-3 max-w-prose text-ink-300">
-            Building AI marketing systems for local businesses in North County San Diego. I respond within 24 hours.
+            Based in North County San Diego. I respond within 24 hours.
           </p>
         </Reveal>
         <Reveal delay={0.05}>

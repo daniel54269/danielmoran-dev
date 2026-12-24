@@ -21,7 +21,7 @@ export default function ContactPage() {
         Let&rsquo;s talk.
       </h1>
       <p className="mt-3 text-ink-300">
-        Building AI marketing systems for local businesses in North County San Diego.
+        Based in North County San Diego. I respond within 24 hours.
       </p>
 
       <div className="mt-10 space-y-3">

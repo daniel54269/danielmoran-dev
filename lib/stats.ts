@@ -26,11 +26,12 @@ export const kpis: Kpi[] = [
     context: "WEG · 27 automations running 72 scheduled tasks",
   },
   {
-    id: "nokkomo-interns",
-    label: "Interns managed",
-    value: 24,
+    id: "crm-leads",
+    label: "Leads into the CRM / week",
+    value: 1800,
+    suffix: "+",
     trend: "up",
-    context: "8 universities · Nokkomo Mints",
+    context: "WEG · verified, with duplicate checks",
   },
   {
     id: "posts-automated",
@@ -38,7 +39,7 @@ export const kpis: Kpi[] = [
     value: 30,
     suffix: "+",
     trend: "up",
-    context: "Cowork pipeline · 12 brands",
+    context: "per brand · HAZE Media Agency, 2024–25",
   },
   {
     id: "mcp-tools",
@@ -62,18 +63,13 @@ export type ActivityEntry = {
 export const activity: ActivityEntry[] = [
   {
     when: "2026",
-    title: "Nokkomo Mints: Amazon conversion 5.7% to 8.9%, Subscribe & Save from 1 subscriber to 70",
-    meta: "CMO / Co-founder",
-  },
-  {
-    when: "Sep 2026",
-    title: "Nokkomo Mints: four channels live (Shopify, Amazon FBA, Walmart, TikTok Shop); B2B wholesale is the growth motion",
-    meta: "CMO / Co-founder",
+    title: "WEG: AI marketing-automation platform live, 27 automations running 72 scheduled tasks, ~60 hrs/week saved, with compliance-gated GenAI content",
+    meta: "72 scheduled tasks · 600+ tests",
   },
   {
     when: "2026",
-    title: "WEG: AI marketing-automation platform live, 27 automations running 72 scheduled tasks, ~60 hrs/week saved, with compliance-gated GenAI content",
-    meta: "72 scheduled tasks · 600+ tests",
+    title: "Nokkomo Mints: Amazon conversion 5.7% to 8.9%, Subscribe & Save from 1 subscriber to 70",
+    meta: "Family brand I co-founded",
   },
   {
     when: "May 2026",
@@ -87,18 +83,13 @@ export const activity: ActivityEntry[] = [
     meta: "Next 15 · Tailwind · MDX",
   },
   {
-    when: "Q1 2026",
-    title: "Closed Director of Marketing role at Novadontics: 3 brands, 90-day HubSpot rebuild",
+    when: "Aug 2025",
+    title: "Finished as Director of Marketing at Novadontics: 3 brands, 90-day HubSpot rebuild",
     meta: "May 2025 – Aug 2025",
   },
   {
-    when: "Q4 2025",
-    title: "Deployed Cowork content pipeline at WEG with Hugging Face MCP",
+    when: "2024–25",
+    title: "HAZE Media Agency: AI content pipeline, 30+ posts a month per brand",
     meta: "Drive → Make.com → Buffer",
-  },
-  {
-    when: "2024",
-    title: "Nokkomo Mints: built and managed an 8-person UCLA intern team across creative, content, and Amazon ops",
-    meta: "CMO / Co-founder",
   },
 ];

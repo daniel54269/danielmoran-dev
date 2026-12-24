@@ -6,7 +6,7 @@ import { VideoTile } from "@/components/VideoTile";
 export const metadata: Metadata = {
   title: "Creative archive",
   description:
-    "Full archive of creative output: AI-generated content, self-produced video, and work directed with the Nokkomo intern team at Nokkomo Mints.",
+    "Full archive of creative output: AI-generated content, self-produced video, and work directed with a student intern team.",
 };
 
 const categories = [
@@ -14,7 +14,7 @@ const categories = [
     label: "AI-generated",
     meta: "Claude · Higgsfield · Buffer",
     blurb:
-      "Content produced and shipped through the AI + automation pipeline I run at WEG and HAZE.",
+      "Content made with the AI and automation pipelines I built at HAZE Media Agency and Wealth Enhancement Group.",
     badge: "AI",
     videos: ["/videos/ai1.mov", "/videos/ai2.mov", "/videos/ai3.mov"],
   },
@@ -29,7 +29,7 @@ const categories = [
     label: "Directed with the intern team",
     meta: "iPhone · CapCut · directed",
     blurb:
-      "Output from the Nokkomo intern team, now 24 across eight universities. I directed the brief, framing, and edit notes.",
+      "Made by a student intern team for Nokkomo Mints. I directed the brief, framing, and edit notes.",
     badge: "Directed",
     videos: ["/videos/ucla1.mp4", "/videos/ucla2.mov", "/videos/ucla3.mp4"],
   },
@@ -44,7 +44,7 @@ export default function CreativeArchivePage() {
       </h1>
       <p className="mt-3 max-w-prose text-ink-300">
         Three lanes of creative output across the marketing function: AI-generated content, self-produced
-        video, and work I&rsquo;ve directed with the Nokkomo intern team.
+        video, and work I&rsquo;ve directed with a student intern team.
       </p>
 
       <div className="mt-12 space-y-12">

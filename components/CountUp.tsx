@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { animate, useInView, useReducedMotion } from "motion/react";
+import { animate, useReducedMotion } from "motion/react";
 
 export type CountUpProps = {
   to: number;
@@ -36,23 +36,33 @@ export function CountUp({
   className,
 }: CountUpProps) {
   const ref = useRef<HTMLSpanElement>(null);
-  const inView = useInView(ref, { once: true, margin: "-40px" });
   const reduce = useReducedMotion();
-  const [display, setDisplay] = useState(reduce ? to : from);
+  // Starts on the real number: search engines, link previews, printouts and slow phones must never read 0.
+  const [display, setDisplay] = useState(to);
 
   useEffect(() => {
-    if (!inView) return;
-    if (reduce) {
-      setDisplay(to);
-      return;
-    }
-    const controls = animate(from, to, {
-      duration,
-      ease: [0.23, 1, 0.32, 1],
-      onUpdate: (v) => setDisplay(v),
+    const el = ref.current;
+    if (!el || reduce) return;
+    let controls: ReturnType<typeof animate> | undefined;
+    let first = true;
+    const io = new IntersectionObserver(([e]) => {
+      const onScreenAtLoad = first && e?.isIntersecting;
+      first = false;
+      if (!e?.isIntersecting) return;
+      io.disconnect();
+      if (onScreenAtLoad) return; // someone is already reading it: leave it alone
+      controls = animate(from, to, {
+        duration,
+        ease: [0.23, 1, 0.32, 1],
+        onUpdate: (v) => setDisplay(v),
+      });
     });
-    return () => controls.stop();
-  }, [inView, from, to, duration, reduce]);
+    io.observe(el);
+    return () => {
+      io.disconnect();
+      controls?.stop();
+    };
+  }, [from, to, duration, reduce]);
 
   return (
     <span ref={ref} className={className}>

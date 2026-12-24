@@ -31,7 +31,7 @@ export default function AboutPage() {
       <div className="prose-custom mt-8">
         <p>
           I&rsquo;m Daniel Moran, an AI marketing leader and marketing engineer based in North County San Diego, California. My background combines a
-          Bachelor of Science in Computer Science from the University of San Diego (2018&ndash;2022) with five
+          Bachelor of Science in Computer Science from the University of San Diego with five
           years of systems engineering at Cubic Transportation Systems, writing Java, Python, and C++ across
           transit-fare programs. I now apply that engineering background to marketing operations: building
           AI-augmented systems for attribution, content production, and CRM automation that help teams ship
@@ -45,14 +45,13 @@ export default function AboutPage() {
           pipelines where every prospect-facing asset passes a compliance screen and human sign-off, and
           architected the multi-channel attribution model leadership uses for budget decisions. Before that I was <strong>Director of Marketing at Novadontics</strong>{" "}
           (May 2025 &ndash; August 2025), where I owned marketing across three brands, reported into the CEO,
-          and rebuilt the HubSpot lifecycle and Google Tag Manager attribution in ninety days. I am also
-          co-founder and CMO of <strong>Nokkomo Mints</strong>, where I built the marketing function from
-          inception, and built an intern program now 24 strong across eight universities, covering creative, content, and Amazon operations.
-          In 2026 our Amazon listing conversion went from 5.7% to 8.9%, and Subscribe &amp; Save grew from 1 subscriber to 70. The brand now sells across four channels (Shopify, Amazon FBA, Walmart, TikTok Shop), and B2B wholesale is the current growth motion.
+          and rebuilt the HubSpot lifecycle and Google Tag Manager attribution in ninety days. Before
+          that I founded and ran <strong>HAZE Media Agency</strong> (May 2024 &ndash; April 2025), where I built an AI
+          content pipeline that made 30+ posts a month per brand and a repeatable way to make TikTok videos.
         </p>
         <p>
-          Separately I run <strong>HAZE</strong>, a registered trademark covering creative brand work in art,
-          music, and apparel, which keeps me current on consumer-side marketing.
+          I also co-founded <strong>Nokkomo Mints</strong>, a family mint brand that my brother runs. In 2026 its Amazon
+          conversion went from 5.7% to 8.9%; the <a href="/work/nokkomo-amazon-ads">case study</a> shows how.
         </p>
 
         <h2>How I think about the work</h2>

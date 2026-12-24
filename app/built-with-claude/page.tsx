@@ -69,7 +69,7 @@ export default function BuiltWithClaudePage() {
           Case studies live in <code>content/work/*.mdx</code> with structured front-matter for the metrics,
           stack, and ordering. The home page and the work index both call <code>getAllWork()</code> from{" "}
           <code>lib/work.ts</code>. Add a new case study, push, deploy. It shows up everywhere with no manual
-          wiring. The same pattern I use for client content pipelines at HAZE.
+          wiring. The same pattern I used for client content pipelines at HAZE.
         </p>
 
         <h3>Résumé pipeline as a separate concern</h3>

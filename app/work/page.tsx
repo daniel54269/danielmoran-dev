@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Container } from "@/components/Container";
 import { CaseCard } from "@/components/CaseCard";
 import { ResultsTicker } from "@/components/ResultsTicker";
 import { getAllWork } from "@/lib/work";
 
+const description =
+  "Selected case studies: AI marketing automation and attribution, a HubSpot and tracking rebuild across three brands, Amazon growth in 2026, and an open-source HubSpot MCP server.";
+
 export const metadata: Metadata = {
   title: "Work",
-  description: "Selected case studies: Amazon Ads turnaround, AI content automation, paid-media attribution, TikTok framework.",
+  description,
+  openGraph: { title: "Daniel Moran: AI and marketing automation work", description, url: "/work", type: "website" },
+  twitter: { card: "summary_large_image", title: "Daniel Moran: AI and marketing automation work", description },
 };
 
 export default async function WorkIndex() {
@@ -35,6 +41,13 @@ export default async function WorkIndex() {
         {rest.map((w) => (
           <CaseCard key={w.slug} entry={w} />
         ))}
+        {/* Same closing line as on every case study page */}
+        <div className="flex flex-col items-start justify-center gap-4 rounded-xl border border-ink-800 p-6 md:p-8">
+          <div className="text-xl leading-snug text-ink-100">Want to talk about a system like this for your team?</div>
+          <Link href="/contact" className="rounded-md bg-accent px-4 py-2.5 text-sm font-medium text-ink-900 hover:bg-accent-soft">
+            Get in touch
+          </Link>
+        </div>
       </div>
     </Container>
   );

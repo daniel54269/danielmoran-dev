@@ -5,14 +5,12 @@ export const site = {
   positioning:
     "I build the AI systems behind modern marketing: generative-AI content with built-in compliance review, multi-channel attribution, and automation that takes recurring work off the team.",
   positioningShort:
-    "Computer Science background and five years of software engineering at Cubic Transportation, applied across marketing leadership at Wealth Enhancement Group, Novadontics, and Nokkomo Mints.",
+    "Computer Science background and five years of software engineering at Cubic Transportation, applied to marketing at Wealth Enhancement Group and Novadontics.",
   location: "North County San Diego, CA",
   email: "daniel54269@gmail.com",
   linkedin: "https://www.linkedin.com/in/danieljosephmoran",
   github: "https://github.com/daniel54269",
   url: "https://danielmoran.dev",
-  resumeHref: "/resume/Daniel-Moran-Resume.pdf",
-  resumeEngineerHref: "/resume/Daniel-Moran-Resume-AI-Engineer.pdf",
 };
 
 export type SkillGroup = { label: string; items: string[] };

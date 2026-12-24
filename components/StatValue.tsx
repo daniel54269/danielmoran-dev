@@ -2,21 +2,12 @@ import { CountUp } from "@/components/CountUp";
 
 /**
  * A case-study stat that counts up when scrolled into view.
- * Only values shaped like "<prefix><number><text>" animate ("85+", "~20 hrs / brand / mo").
- * Values with two numbers ("5.7% → 8.9%", "3 → 1") or none ("Same day") stay static,
- * because counting either side from zero would misstate them.
- * Screen readers get the exact text; the animated copy is aria-hidden.
+ * Only a stand-alone number of 5 or more animates ("85+", "~20 hrs / brand / mo").
+ * Everything else stays as written: two numbers ("5.7% → 8.9%", "78.5 / 200"), a number inside
+ * a word ("B2B"), small ones ("1 env var") and none ("Same day").
  */
 export function StatValue({ value, className }: { value: string; className?: string }) {
-  const m = value.match(/^(\D*?)(\d+)(\D*)$/);
-  if (!m) return <span className={className}>{value}</span>;
-  const [, prefix = "", num = "0", suffix = ""] = m;
-  return (
-    <span className={className}>
-      <span className="sr-only">{value}</span>
-      <span aria-hidden="true">
-        <CountUp to={Number(num)} prefix={prefix} suffix={suffix} duration={1.1} />
-      </span>
-    </span>
-  );
+  const [, prefix, num, suffix] = value.match(/^([^\dA-Za-z]*)(\d+)((?:[^\dA-Za-z]\D*)?)$/) ?? [];
+  if (!num || Number(num) < 5) return <span className={className}>{value}</span>;
+  return <CountUp to={Number(num)} prefix={prefix} suffix={suffix} duration={1.1} className={className} />;
 }
