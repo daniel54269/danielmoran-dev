@@ -44,8 +44,12 @@ export default async function WorkPage({ params }: { params: Promise<{ slug: str
             <span>{entry.domain}</span>
             <span className="hidden h-1 w-1 rounded-full bg-ink-700 sm:block" />
             <span>{entry.role}</span>
-            <span className="hidden h-1 w-1 rounded-full bg-ink-700 sm:block" />
-            <span>{entry.year}</span>
+            {entry.year && (
+              <>
+                <span className="hidden h-1 w-1 rounded-full bg-ink-700 sm:block" />
+                <span>{entry.year}</span>
+              </>
+            )}
           </div>
           <h1 className="mt-4 font-serif font-normal text-4xl sm:text-5xl tracking-tight text-ink-50 max-w-3xl leading-[1.05]">
             {entry.headline}

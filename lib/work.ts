@@ -8,7 +8,7 @@ export type WorkMeta = {
   client: string;
   domain: string;
   role: string;
-  year: string;
+  year?: string;
   headline: string;
   metric: { label: string; value: string }[];
   stack: string[];
