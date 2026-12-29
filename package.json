@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "resume": "node resume/build.mjs"
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "geist": "^1.7.0",
@@ -21,13 +23,17 @@
     "shiki": "^1.24.0"
   },
   "devDependencies": {
+    "@playwright/test": "1.62.1",
+    "@testing-library/react": "16.3.3",
     "@types/node": "^22",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
     "autoprefixer": "^10.4.20",
+    "jsdom": "29.1.1",
     "postcss": "^8.5.1",
     "tailwindcss": "^3.4.17",
-    "typescript": "^5.7.0"
+    "typescript": "^5.7.0",
+    "vitest": "5.1.2"
   },
   "overrides": {
     "@types/react": "19.3.0",

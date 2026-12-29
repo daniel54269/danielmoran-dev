@@ -15,8 +15,16 @@ npm run build && npm start
 - **Case studies** live in `content/work/*.mdx`. Front-matter drives the cards on `/` and `/work` (metrics, stack, ordering, featured flag).
 - **Bio / positioning** lives in `lib/site.ts`.
 - **Skills grid** also in `lib/site.ts`.
-- **Résumé PDFs** in `public/resume/` are generated. Edit `resume/build.mjs` (bullets tagged per variant: AI Marketing, AI Engineer) and run `npm run resume`.
-- **LinkedIn copy** lives in `resume/linkedin.md`.
+
+## Tests
+
+```bash
+npm run typecheck
+npm test                              # components and content
+npm run build && npm run test:e2e     # the built site in a browser, phone and desktop width
+```
+
+GitHub runs all of them on every push.
 
 ## Deploying
 
