@@ -20,7 +20,11 @@ function detectSource(): WelcomeMessage | null {
   const name = params.get("to") ?? params.get("for");
   const role = params.get("role");
   const utmSource = (params.get("utm_source") ?? "").toLowerCase();
-  const ref = document.referrer.toLowerCase();
+  let host = "";
+  try {
+    host = new URL(document.referrer).hostname;
+  } catch {}
+  const cameFrom = (site: string) => host === site || host.endsWith(`.${site}`);
 
   // Explicit personalization (highest priority — typically from a cold email link)
   if (name) {
@@ -33,7 +37,7 @@ function detectSource(): WelcomeMessage | null {
   }
   if (role === "hom" || role === "head-of-marketing") {
     return {
-      eyebrow: "For: Head of Marketing search",
+      eyebrow: "Head of Marketing",
       greeting: "Start with the Approach. It is the fastest read.",
       ctaLabel: "Approach",
       ctaHref: "#approach",
@@ -41,7 +45,7 @@ function detectSource(): WelcomeMessage | null {
   }
   if (role === "ai-marketing" || role === "pmm" || role === "product-marketing") {
     return {
-      eyebrow: "For: AI Marketing search",
+      eyebrow: "AI Marketing",
       greeting: "Start with the Wealth Enhancement Group case study: AI automation, governed GenAI content, attribution.",
       ctaLabel: "Case study",
       ctaHref: "/work/weg-paid-media",
@@ -49,7 +53,7 @@ function detectSource(): WelcomeMessage | null {
   }
   if (role === "engineer" || role === "marketing-engineer" || role === "ai-engineer") {
     return {
-      eyebrow: "For: Marketing Engineer search",
+      eyebrow: "Marketing Engineering",
       greeting: "The open-source MCP server is the fastest proof.",
       ctaLabel: "Built with Claude",
       ctaHref: "#built-with-claude",
@@ -57,7 +61,7 @@ function detectSource(): WelcomeMessage | null {
   }
 
   // Referrer-based routing
-  if (ref.includes("linkedin.com") || utmSource.includes("linkedin")) {
+  if (cameFrom("linkedin.com") || utmSource.includes("linkedin")) {
     return {
       eyebrow: "From LinkedIn",
       greeting: "Welcome. Start with the Pipeline.",
@@ -65,7 +69,7 @@ function detectSource(): WelcomeMessage | null {
       ctaHref: "#pipeline",
     };
   }
-  if (ref.includes("github.com") || utmSource.includes("github")) {
+  if (cameFrom("github.com") || utmSource.includes("github")) {
     return {
       eyebrow: "From GitHub",
       greeting: "Start with the open-source MCP server and how this site was built.",
@@ -73,27 +77,12 @@ function detectSource(): WelcomeMessage | null {
       ctaHref: "#built-with-claude",
     };
   }
-  if (ref.includes("twitter.com") || ref.includes("x.com") || utmSource.includes("twitter") || utmSource.includes("x")) {
+  if (cameFrom("x.com") || cameFrom("twitter.com") || utmSource.includes("twitter") || utmSource === "x") {
     return {
       eyebrow: "From X",
       greeting: "The Creative section is a strong starting point.",
       ctaLabel: "Creative",
       ctaHref: "#creative",
-    };
-  }
-  if (
-    ref.includes("indeed.com") ||
-    ref.includes("wellfound.com") ||
-    ref.includes("ycombinator.com") ||
-    ref.includes("workatastartup.com") ||
-    ref.includes("lever.co") ||
-    ref.includes("greenhouse.io")
-  ) {
-    return {
-      eyebrow: "From a job board",
-      greeting: "The Approach is the fastest summary of how I work.",
-      ctaLabel: "Approach",
-      ctaHref: "#approach",
     };
   }
 

@@ -7,7 +7,6 @@ import {
   IconGitHub,
   IconLinkedIn,
   IconMenu,
-  IconSearch,
 } from "./Icons";
 import { site } from "@/lib/site";
 
@@ -17,7 +16,7 @@ const labelMap: Record<string, string> = {
   playbook: "Approach",
   stack: "Stack",
   about: "About",
-  contact: "Documents",
+  contact: "Contact",
   "built-with-claude": "Built with Claude",
 };
 
@@ -60,11 +59,6 @@ export function TopBar({ onOpenMenu }: { onOpenMenu: () => void }) {
       </div>
 
       <div className="flex items-center gap-2">
-        <div className="hidden items-center gap-2 rounded-md border border-ink-800 bg-ink-900 px-2.5 py-1 text-xs text-ink-500 sm:flex">
-          <IconSearch className="h-3.5 w-3.5" />
-          <span>Search</span>
-          <kbd className="ml-1 rounded border border-ink-700 bg-ink-800 px-1.5 py-0.5 text-[10px] text-ink-400">⌘K</kbd>
-        </div>
         <a
           href={site.github}
           target="_blank"

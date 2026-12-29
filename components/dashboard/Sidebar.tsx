@@ -35,7 +35,7 @@ const items: Item[] = [
   { href: "/#about", label: "About", icon: IconAbout, section: "about", altHref: "/about" },
   { href: "/stack", label: "Stack", icon: IconStack, altHref: "/stack" },
   { href: "/built-with-claude", label: "Built with Claude", icon: IconCode, altHref: "/built-with-claude" },
-  { href: "/#documents", label: "Documents", icon: IconDocuments, section: "documents", altHref: "/contact" },
+  { href: "/#documents", label: "Contact", icon: IconDocuments, section: "documents", altHref: "/contact" },
 ];
 
 /** Tracks which section id is most prominent on screen. Only meaningful on the home page. */
@@ -125,7 +125,8 @@ export function Sidebar({ onNavigate }: { onNavigate?: () => void }) {
             >
               {active && (
                 <motion.span
-                  layoutId="sidebar-active-pill"
+                  // The two menus need different ids: sharing one keeps the closed phone menu on top of the page
+                  layoutId={onNavigate ? "drawer-active-pill" : "sidebar-active-pill"}
                   className="absolute inset-0 -z-10 rounded-md bg-ink-800/80"
                   transition={{ type: "spring", stiffness: 380, damping: 32, mass: 0.6 }}
                   aria-hidden="true"

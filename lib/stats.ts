@@ -80,7 +80,7 @@ export const activity: ActivityEntry[] = [
   {
     when: "May 2026",
     title: "Deployed danielmoran.dev on Vercel: Next.js portfolio with dashboard treatment",
-    meta: "Next 15 · Tailwind · MDX",
+    meta: "Next.js · Tailwind · MDX",
   },
   {
     when: "Aug 2025",

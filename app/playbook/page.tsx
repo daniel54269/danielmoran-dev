@@ -127,8 +127,8 @@ export default function PlaybookPage() {
         <hr />
 
         <p>
-          If you are hiring for AI marketing or marketing engineering, or considering a project, I&rsquo;d be glad to
-          discuss your specific situation. <Link href="/contact">Get in touch</Link> or{" "}
+          Want to talk through how this would look at your company?{" "}
+          <Link href="/contact">Get in touch</Link> or{" "}
           <a href={`mailto:${site.email}`}>email me directly</a>.
         </p>
       </div>

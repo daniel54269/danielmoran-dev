@@ -287,7 +287,7 @@ export default async function HomePage() {
       <Spotlight id="documents" className={sectionWrap}>
         <Reveal>
           <div className={sectionEyebrow}>
-            Documents <span className="text-ink-600">·</span>{" "}
+            Contact <span className="text-ink-600">·</span>{" "}
             <span className="text-ink-500">10 sec</span>
           </div>
           <h2 className={`${sectionHeadline} italic`}>Let&rsquo;s talk.</h2>
