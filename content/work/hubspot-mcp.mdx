@@ -24,7 +24,7 @@ Marketing platforms expose extensive APIs, but they are typically accessed throu
 
 [MCP](https://modelcontextprotocol.io), the Model Context Protocol Anthropic shipped in late 2024, is the protocol that closes that loop. It standardizes how AI assistants (Claude, Cursor, others) call external tools. If you write an MCP server for HubSpot, Claude can answer "what is the total amount in Sales Qualified, sorted by owner" against your real data.
 
-So I wrote one. It's on GitHub: [daniel54269/hubspot-mcp](https://github.com/daniel54269/hubspot-mcp).
+So I built one. It's on GitHub: [daniel54269/hubspot-mcp](https://github.com/daniel54269/hubspot-mcp).
 
 ## What it does
 
@@ -44,7 +44,7 @@ So I wrote one. It's on GitHub: [daniel54269/hubspot-mcp](https://github.com/dan
 
 ## Architecture decisions
 
-**Typed HubSpot client, no SDK.** HubSpot's first-party Node SDK is 1.5 MB and pulls in a lot. I wrote a 70-line wrapper around `fetch` that types only the fields these tools use. Smaller install, less surface, clearer code.
+**Typed HubSpot client, no SDK.** HubSpot's first-party Node SDK is 1.5 MB and pulls in a lot. A 70-line wrapper around `fetch` types only the fields these tools use. Smaller install, less surface, clearer code.
 
 **One file per tool family.** `tools/contacts.ts`, `tools/deals.ts`, etc. Each file exports `registerXTools(server, hs)`. Adding a tool is "drop a function and import it"; the same pattern as adding a route in a small Express app. Easy to fork and extend.
 

@@ -8,7 +8,7 @@ headline: "30+ posts/month per brand, zero manual queueing. Cowork + Claude + MC
 description: "End-to-end content pipeline that takes a brand brief and ships finished posts to social. Built at HAZE for multi-brand agency throughput, now deployed at WEG with Hugging Face MCP for asset generation."
 metric:
   - { label: "Posts / month", value: "30+ per brand" }
-  - { label: "Manual steps", value: "0" }
+  - { label: "Posts queued by hand", value: "0" }
   - { label: "Time saved", value: "~20 hrs / brand / mo" }
   - { label: "Brands shipped", value: "12+" }
 stack: ["Cowork", "Claude", "Hugging Face MCP", "Make.com", "Zapier", "Buffer", "Google Drive"]
@@ -50,7 +50,7 @@ Brand brief (Drive doc)
 
 - **Brand brief**: structured doc per client covering voice, audience, pillars, no-go list, and current campaigns. The prompt template reads it on every run.
 - **Cowork / Claude generation**: variants generated under a strict format spec. Multiple concept options per post, ranked by adherence to the brand's pillars.
-- **Hugging Face MCP**: lets the agent call image generation directly when it needs a specific asset, rather than waiting for a human to source it. A critical unlock that moved the pipeline from "human + AI" to "agent end-to-end."
+- **Hugging Face MCP**: lets the agent call image generation directly when it needs a specific asset, rather than waiting for a human to source it. No one has to stop and find an image before a draft is ready.
 - **Drive landing**: filenames include brand + pillar + date. Make.com watches the folder.
 - **Validation**: regex + LLM check against the brand's no-go list (banned phrases, competitor names, off-brand voice). Failed items get flagged for human review instead of silently shipping.
 - **Buffer scheduling**: cadence rules per brand. Calendar self-fills.
@@ -58,7 +58,7 @@ Brand brief (Drive doc)
 
 ## At WEG
 
-Same architecture, different inputs. The brand brief becomes the firm's voice and compliance constraints; outputs feed lifecycle email, webinar promotion, and organic social. The pipeline does not care whether it is a DTC brand or a financial-services firm. The brief is the swap point.
+Same architecture, different inputs. The brand brief becomes the firm's voice and compliance constraints; outputs feed lifecycle email, webinar promotion, and organic social. The pipeline does not care whether it is a DTC brand or a financial-services firm. The brief is the swap point. At WEG I built in one more stop: every prospect-facing draft goes through an automated compliance check and a person's sign-off.
 
 ## Outcome
 

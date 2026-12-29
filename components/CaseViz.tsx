@@ -194,7 +194,7 @@ function Pipeline() {
         ))}
       </div>
       <div className="a a-fade font-mono text-[10px] uppercase tracking-[0.14em] text-ink-400" style={d(0.9)}>
-        0 manual steps · 12+ brands
+        0 posts queued by hand · 12+ brands
       </div>
     </div>
   );

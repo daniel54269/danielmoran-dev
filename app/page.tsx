@@ -270,7 +270,7 @@ export default async function HomePage() {
                 I&rsquo;m Daniel, an AI marketing leader and marketing engineer based in North County San Diego. CS from the University of San Diego, plus five years of systems engineering at <strong className="text-ink-50">Cubic Transportation</strong> in Java, Python, and C++. I now apply that engineering background to marketing operations: building AI-augmented systems for attribution, content production, and CRM automation.
               </p>
               <p>
-                Today I run AI marketing automation, GenAI content, and attribution at <strong className="text-ink-50">Wealth Enhancement Group</strong>, after serving as <strong className="text-ink-50">Director of Marketing at Novadontics</strong> (May 2025 – Aug 2025; 3 brands, reporting to CEO).
+                At <strong className="text-ink-50">Wealth Enhancement Group</strong> I&rsquo;ve built AI marketing automation, GenAI content pipelines and an attribution model, after serving as <strong className="text-ink-50">Director of Marketing at Novadontics</strong> (May 2025 – Aug 2025; 3 brands, reporting to CEO).
               </p>
               <p>
                 Before that I founded and ran <strong className="text-ink-50">HAZE Media Agency</strong> (May 2024 – Apr 2025): an AI content pipeline with 30+ posts a month per brand, and TikTok campaigns that passed a million views.
